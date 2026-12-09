@@ -20,9 +20,9 @@
 PLAYER 1    : Sivanesh S
 LOCATION    : Chennai, India
 CLASS       : Learner / Builder
-LEVEL       : 1  [#####-----] growing every day
-CURRENTLY   : learning Git and GitHub
-NEXT QUEST  : build and publish my first real project
+LEVEL       : 2  [#######---] growing every day
+CURRENTLY   : learning Docker, Java and Generative AI
+NEXT QUEST  : build a Java project and containerize it
 ```
 
 ## Inventory
