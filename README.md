@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="SIVANESH.S - leveling up" width="100%" />
+
 
 <br />
 
