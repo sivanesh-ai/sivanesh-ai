@@ -1,6 +1,6 @@
 <div align="center">
 
-
+<img src="assets/banner.svg" alt="SIVANESH.S - leveling up" width="100%" />
 
 <br />
 
@@ -14,4 +14,45 @@
 
 <br />
 
+## Player profile
 
+```text
+PLAYER 1    : Sivanesh S
+LOCATION    : Chennai, India
+CLASS       : Learner / Builder
+LEVEL       : 1  [#####-----] growing every day
+CURRENTLY   : learning Git and GitHub
+NEXT QUEST  : build and publish my first real project
+```
+
+## Inventory
+
+| Slot | Item |
+| --- | --- |
+| Tools | Git, GitHub |
+| Learning | (add what you are learning here) |
+| Interests | Games, tech, AI |
+
+## Quest log
+
+- [x] Create my GitHub profile
+- [x] Complete my first Git and GitHub practice
+- [ ] Build my first full project
+- [ ] Get my first star
+- [ ] Contribute to an open-source project
+
+## Streak
+
+<div align="center">
+
+<img height="150" src="https://streak-stats.demolab.com/?user=sivanesh-ai&theme=github-dark&hide_border=true&background=0d1117&ring=3fb950&fire=3fb950&currStreakLabel=3fb950" alt="GitHub streak" />
+
+</div>
+
+## Contact
+
+<!-- Replace YOUR_EMAIL and YOUR_ID, then remove this comment line -->
+[![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=3fb950)](mailto:YOUR_EMAIL)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=3fb950)](https://www.linkedin.com/in/YOUR_ID)
+
+<img src="assets/footer.svg" alt="" width="100%" />
