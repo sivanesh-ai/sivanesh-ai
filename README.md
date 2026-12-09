@@ -20,24 +20,24 @@
 PLAYER 1    : Sivanesh S
 LOCATION    : Chennai, India
 CLASS       : Learner / Builder
-LEVEL       : 1  [#####-----] growing every day
-CURRENTLY   : learning Git and GitHub
-NEXT QUEST  : build and publish my first real project
+LEVEL       : 2  [#######---] growing every day
+CURRENTLY   : learning Docker, Java and Generative AI
+NEXT QUEST  : build a Java project and containerize it
 ```
 
 ## Inventory
 
 | Slot | Item |
 | --- | --- |
-| Tools | Git, GitHub |
-| Learning | (add what you are learning here) |
-| Interests | Games, tech, AI |
+| Tools |Git, GitHub, Docker |
+| Learning |  Docker, Java (OOPs), DBMS, Generative AI|
+| Interests |  Software development, containerization & DevOps, AI & generative AI, building real-world projects |
 
 ## Quest log
 
 - [x] Create my GitHub profile
 - [x] Complete my first Git and GitHub practice
-- [ ] Build my first full project
+- [x] Build my first full project
 - [ ] Get my first star
 - [ ] Contribute to an open-source project
 
@@ -52,7 +52,7 @@ NEXT QUEST  : build and publish my first real project
 ## Contact
 
 <!-- Replace YOUR_EMAIL and YOUR_ID, then remove this comment line -->
-[![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=3fb950)](mailto:YOUR_EMAIL)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=3fb950)](https://www.linkedin.com/in/YOUR_ID)
+[![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=3fb950)](mailto:sivaneshttk@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=3fb950)](https://www.linkedin.com/in/sivanesh-s-94a291425)
 
 
