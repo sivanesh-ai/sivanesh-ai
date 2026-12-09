@@ -29,9 +29,9 @@ NEXT QUEST  : build and publish my first real project
 
 | Slot | Item |
 | --- | --- |
-| Tools | Git, GitHub |
-| Learning | (add what you are learning here) |
-| Interests | Games, tech, AI |
+| Tools | Git, GitHub, Docker |
+| Learning | Docker, Java (OOPs), DBMS, Generative AI |
+| Interests | Interests: Software development, containerization & DevOps, AI & generative AI, building real-world projects |
 
 ## Quest log
 
