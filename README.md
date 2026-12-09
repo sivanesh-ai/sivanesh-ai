@@ -55,4 +55,4 @@ NEXT QUEST  : build and publish my first real project
 [![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=3fb950)](mailto:YOUR_EMAIL)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=3fb950)](https://www.linkedin.com/in/YOUR_ID)
 
-<img src="assets/footer.svg" alt="" width="100%" />
+
