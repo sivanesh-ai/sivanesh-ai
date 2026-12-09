@@ -53,6 +53,6 @@ NEXT QUEST  : build a Java project and containerize it
 
 <!-- Replace YOUR_EMAIL and YOUR_ID, then remove this comment line -->
 [![Email](https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=3fb950)](mailto:sivaneshttk@gmail.com)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=3fb950)](https:www.linkedin.com/in/sivanesh-s-94a291425)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=3fb950)](https://www.linkedin.com/in/sivanesh-s-94a291425)
 
 
